@@ -1,0 +1,12 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+#chat {
+  width: 300px;
+  height: 300px;
+  border: 1px solid black;
+  margin: auto;
+  overflow-y: scroll;
+}
